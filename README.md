@@ -116,4 +116,4 @@ Contributions, issues, and feature requests are welcome. Before opening a pull r
 
 ## License
 
-See [LICENSE](LICENSE).
+robotics-toolbox-cpp Non-Commercial License: commercial use needs written permission from the owner. See [LICENSE](LICENSE).
